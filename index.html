@@ -32,6 +32,23 @@
     <p class="note">An educational project about caffeine and teen health.</p>
   </main>
 
+  <section id="calculator" class="calculator-section">
+    <p class="eyebrow">INTERACTIVE TOOL</p>
+    <h2>CAFFEINE CALCULATOR</h2>
+    <p>Enter the caffeine amount listed on your drink.</p>
+
+    <div class="calculator-box">
+      <label for="caffeine">Caffeine amount (mg)</label>
+      <input type="number" id="caffeine" placeholder="Example: 160" min="0">
+      <button onclick="calculateCaffeine()">COMPARE AMOUNT</button>
+      <div id="result"></div>
+      <p class="calculator-note">
+        This tool compares caffeine amounts with the 100 mg reference
+        used in this project. It does not predict individual health effects.
+      </p>
+    </div>
+  </section>
+
   <section class="features">
     <h2>EXPLORE THE SIMULATOR</h2>
     <div class="feature-grid">
@@ -61,6 +78,6 @@
   <footer>
     <p>CAN CHECK. | TEEN ENERGY DRINK AWARENESS</p>
   </footer>
-
+<script src="script.js"></script>
 </body>
 </html>
