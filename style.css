@@ -186,3 +186,68 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+.calculator-section {
+  padding: 80px 20px;
+  text-align: center;
+  background: #101010;
+}
+
+.calculator-section h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.calculator-section > p {
+  color: #aaa;
+}
+
+.calculator-box {
+  max-width: 480px;
+  margin: 35px auto 0;
+  padding: 35px;
+  background: #191919;
+  border: 1px solid #333;
+  border-radius: 12px;
+}
+
+.calculator-box label {
+  display: block;
+  margin-bottom: 12px;
+  text-align: left;
+}
+
+.calculator-box input {
+  width: 100%;
+  padding: 14px;
+  background: #090909;
+  border: 1px solid #444;
+  color: white;
+  border-radius: 5px;
+  font-size: 16px;
+  margin-bottom: 18px;
+}
+
+.calculator-box button {
+  width: 100%;
+  padding: 15px;
+  background: #e62929;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#result {
+  margin-top: 22px;
+  color: #ff5555;
+  line-height: 1.7;
+}
+
+.calculator-note {
+  color: #888;
+  font-size: 12px;
+  line-height: 1.6;
+  margin-top: 20px;
+}
